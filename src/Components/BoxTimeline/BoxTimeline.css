@@ -1,0 +1,26 @@
+.box-timeline {
+    padding: 1.4rem 1rem;
+    background-color: #1F1C2699;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 15px;
+    margin: 0 auto;
+}
+
+.box-timeline:hover {
+    box-shadow: var(--main-color) 0px 1px 15px;
+    transition: 0.8s;
+}
+
+
+.box-timeline h4 {
+    color: var(--main-color);
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
+}
+
+.box-timeline p {
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    max-width: 100%;
+}
